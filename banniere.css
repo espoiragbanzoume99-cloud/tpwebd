@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Bannière */
+.banner {
+    height: 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 20px;
+
+    background: linear-gradient(135deg, #1e3a8a, #2563eb, #06b6d4);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Logos */
+.logo {
+    height: 70px;
+    width: auto;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+/* Lien logo */
+.logo-link {
+    text-decoration: none;
+}
+
+/* Titre */
+.title {
+    text-align: center;
+    color: white;
+}
+
+.title h1 {
+    margin: 0;
+    font-size: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.title p {
+    margin: 5px 0 0 0;
+    font-size: 13px;
+    opacity: 0.9;
+}

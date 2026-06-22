@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire d'inscription</title>
+    <link rel="stylesheet" href="formulaire.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Formulaire d'inscription</h1>
+
+        <form action="traitement.php" method="post" class="formulaire">
+
+            <!-- Coordonnées -->
+            <fieldset>
+                <legend>Vos coordonnées</legend>
+
+                <div class="champ">
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+
+                <div class="champ">
+                    <label for="prenom">Prénom</label>
+                    <input type="text" id="prenom" name="prenom" required>
+                </div>
+
+                <div class="champ">
+                    <label for="age">Âge</label>
+                    <input type="number" id="age" name="age" min="1" max="120">
+                </div>
+
+                <div class="champ">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="champ">
+                    <label for="password">Mot de passe</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+            </fieldset>
+
+            <!-- Localisation -->
+            <fieldset>
+                <legend>Votre localisation</legend>
+
+                <div class="champ">
+                    <label for="pays">Pays</label>
+
+                    <select id="pays" name="pays">
+                        <optgroup label="Afrique">
+                            <option value="benin">Bénin</option>
+                            <option value="togo">Togo</option>
+                            <option value="senegal">Sénégal</option>
+                            <option value="coteivoire">Côte d'Ivoire</option>
+                        </optgroup>
+
+                        <optgroup label="Europe">
+                            <option value="france">France</option>
+                            <option value="espagne">Espagne</option>
+                            <option value="italie">Italie</option>
+                            <option value="royaumeuni">Royaume-Uni</option>
+                        </optgroup>
+
+                        <optgroup label="Amérique">
+                            <option value="canada">Canada</option>
+                            <option value="etatsunis">États-Unis</option>
+                        </optgroup>
+
+                        <optgroup label="Asie">
+                            <option value="chine">Chine</option>
+                            <option value="japon">Japon</option>
+                        </optgroup>
+                    </select>
+                </div>
+            </fieldset>
+
+            <!-- Souhait -->
+            <fieldset>
+                <legend>Votre souhait</legend>
+
+                <div class="radio-group">
+
+                    <label>
+                        <input type="radio" name="souhait" value="riche">
+                        Être riche
+                    </label>
+
+                    <label>
+                        <input type="radio" name="souhait" value="celebre">
+                        Être célèbre
+                    </label>
+
+                    <label>
+                        <input type="radio" name="souhait" value="intelligent">
+                        Être encore plus intelligent
+                    </label>
+
+                    <label>
+                        <input type="radio" name="souhait" value="autre">
+                        Autre
+                    </label>
+
+                </div>
+
+                <div class="champ">
+                    <label for="precisions">Précisions</label>
+                    <textarea id="precisions" name="precisions" rows="5"
+                        placeholder="Précisez votre souhait..."></textarea>
+                </div>
+            </fieldset>
+
+            <!-- Boutons -->
+            <div class="boutons">
+                <input type="submit" value="Envoyer">
+                <input type="reset" value="Réinitialiser">
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

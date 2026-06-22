@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+    min-height: 100vh;
+    padding: 40px 20px;
+    color: #1e293b;
+}
+
+/* CONTENEUR */
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    color: #1e3a8a;
+    font-size: 28px;
+}
+
+.header p {
+    color: #2563eb;
+    margin-top: 5px;
+}
+
+/* CARD */
+.table-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    overflow-x: auto;
+}
+
+/* TABLE */
+.tableau-programmation {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+/* cellules */
+.tableau-programmation td {
+    border: 2px solid #dbeafe;
+    padding: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* effet hover */
+.tableau-programmation td:hover {
+    background: #dbeafe;
+    cursor: pointer;
+}
+
+/* cellules spéciales */
+.header-vide {
+    background: #f1f5f9;
+    height: 30px;
+}
+
+/* texte en diagonale */
+.en-diagonale {
+    display: inline-block;
+    transform: rotate(-15deg);
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+/* responsive */
+@media (max-width: 600px) {
+    .tableau-programmation td {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+}

@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    /* 🌈 BACKGROUND MODERNE UNIFIÉ */
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+
+    min-height: 100vh;
+    padding: 40px 20px;
+    color: #1e293b;
+}
+
+/* CONTENEUR PRINCIPAL */
+.cv-container {
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+/* HEADER CV */
+.cv-header {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: white;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/* PHOTO */
+.photo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 5px solid white;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+/* effet photo */
+.photo:hover {
+    transform: scale(1.05);
+}
+
+/* INFOS HEADER */
+.header-info h1 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.header-info h3 {
+    font-weight: normal;
+    margin-bottom: 12px;
+    opacity: 0.9;
+}
+
+.header-info p {
+    margin-bottom: 5px;
+}
+
+/* SECTIONS */
+.section {
+    padding: 25px 30px;
+    border-bottom: 1px solid #e2e8f0;
+    transition: 0.3s;
+}
+
+/* effet hover section */
+.section:hover {
+    background: #f8fafc;
+}
+
+/* TITRES */
+.section h2 {
+    color: #2563eb;
+    margin-bottom: 15px;
+    border-left: 5px solid #2563eb;
+    padding-left: 10px;
+}
+
+/* LISTES */
+.section ul {
+    padding-left: 20px;
+}
+
+.section li {
+    margin-bottom: 8px;
+}
+
+/* SKILLS */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills span {
+    background: #dbeafe;
+    color: #1e3a8a;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* effet hover skills */
+.skills span:hover {
+    background: #2563eb;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .cv-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .photo {
+        width: 120px;
+        height: 120px;
+    }
+
+    .header-info h1 {
+        font-size: 22px;
+    }
+}

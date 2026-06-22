@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    height: 100vh;
+    background: linear-gradient(180deg, #0f172a, #111827);
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+}
+
+/* Logo */
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+/* Liens */
+.link {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 14px 20px;
+    margin: 5px 10px;
+    border-radius: 10px;
+    transition: 0.25s ease;
+    font-size: 15px;
+}
+
+/* Hover moderne */
+.link:hover {
+    background: rgba(59, 130, 246, 0.15);
+    color: white;
+    transform: translateX(5px);
+}
+
+/* Actif */
+.link.active {
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+}
